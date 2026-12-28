@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Panel · Rhea Supplements</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/admin.css">
+  <script src="js/config.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/backend.js"></script>
+</head>
+<body>
+  <header class="ad-top">
+    <a class="ad-brand" href="index.html"><img src="assets/logo-navy.png" alt="Rhea Supplements" height="34"></a>
+    <span class="ad-title">Panel de administración</span>
+    <span class="ad-user" data-user></span>
+    <button type="button" class="ad-btn ad-btn--ghost" data-logout hidden>Cerrar sesión</button>
+  </header>
+  <p class="ad-demo" data-demo hidden>Modo demostración: los pedidos y el stock que ves aquí viven solo en este navegador. Con la base de datos real conectada, este panel exige una cuenta de administración.</p>
+  <main id="app" class="ad-main" aria-live="polite"><p class="ad-muted">Cargando…</p></main>
+  <script src="js/admin.js"></script>
+</body>
+</html>
